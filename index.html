@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقع الساعات</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background: #222;
+      color: #fff;
+      padding: 15px;
+      font-size: 1.2rem;
+    }
+
+    .hero {
+      padding: 50px 20px;
+      background: linear-gradient(135deg, #222, #444);
+      color: #fff;
+    }
+
+    .hero h1 {
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    .hero button {
+      background: #e46917;
+      color: #fff;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      background: #e65c00;
+      transform: scale(1.05);
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+      gap: 20px;
+      padding: 30px 15px;
+      flex-grow: 1;
+    }
+
+    .product {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: 0.3s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    .product img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .product h3 {
+      margin: 10px 0 5px;
+      font-size: 1.1rem;
+    }
+
+    .product p {
+      margin: 5px 0 15px;
+      color: #777;
+    }
+
+    .buy-btn {
+      background: #ff6600;
+      color: #fff;
+      border: none;
+      padding: 10px;
+      border-radius: 0 0 15px 15px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    .buy-btn:hover {
+      background: #e65c00;
+    }
+
+    footer {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      margin-top: auto;
+    }
+
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    .social-icons a {
+      font-size: 1.5rem;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      transform: scale(1.2);
+      text-shadow: 0 0 8px rgba(255,255,255,0.7);
+    }
+
+    .fa-facebook { color: #1877f2; }
+    .fa-instagram { color: #e1306c; }
+    .fa-whatsapp { color: #25d366; }
+    .fa-envelope { color: #ff6600; }
+  </style>
+</head>
+<body>
+
+  <header>ELEMAM STORE</header>
+
+  <section class="hero">
+    <h1>أفضل الساعات بتصميمات عصرية</h1>
+    <button onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">تسوق الآن</button>
+  </section>
+
+  <section class="products" id="products">
+    <!-- 10 منتجات مؤقت -->
+    <div class="product" data-name="ساعة 1" data-price="500" data-images='["img/watch1-1.jpg", "img/watch1-2.jpg"]'>
+  <img src="so1" alt="ساعة 1" class="so2">
+  <h3>carbon watch</h3>
+  <p>سعر: 400 جنيه</p>
+  <button class="buy-btn">شراء</button>
+</div>
+
+    <div class="product">
+      <img src="so14" alt="">
+      <h3>Patek Philippe </h3>
+      <p>سعر: 500 جنيه</p>
+      <button class="buy-btn">شراء</button>
+    </div>
+    <div class="product">
+      <img src="so12" alt="">
+      <h3>Tissot</h3>
+      <p>سعر: 250 جنيه</p>
+      <button class="buy-btn">شراء</button>
+    </div>
+    <div class="product">
+      <img src="so11" alt="">
+      <h3>Breitling</h3>
+      <p>سعر: 199 جنيه</p>
+      <button class="buy-btn">شراء</button>
+    </div>
+    <div class="product">
+      <img src="so5" alt="">
+      <h3>Rolex</h3>
+      <p>سعر: 350 جنيه</p>
+      <button class="buy-btn">شراء</button>
+    </div>
+    <div class="product">
+      <img src="so15" alt="">
+      <h3>Casio</h3>
+      <p>سعر: 199 جنيه</p>
+      <button class="buy-btn">شراء</button>
+    </div>
+    <div class="product">
+      <img src="so16" alt="">
+      <h3>Chanel</h3>
+      <p>سعر: 199 جنيه</p>
+      <button class="buy-btn">شراء</button>
+    </div>
+    <div class="product">
+      <img src="so17" alt="">
+      <h3>Kedman</h3>
+      <p>سعر: 150 جنيه</p>
+      <button class="buy-btn">شراء</button>
+    </div>
+    <div class="product">
+      <img src="so18" alt="">
+      <h3>Ap </h3>
+      <p>سعر: 600 جنيه</p>
+      <button class="buy-btn">شراء</button>
+    </div>
+    <div class="product">
+      <img src="so19" alt="">
+      <h3>Bvlgari</h3>
+      <p>سعر: 300 جنيه</p>
+      <button class="buy-btn">شراء</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>تواصل معنا</p>
+    <div class="social-icons">
+      <a href="mahmoud37medo@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://www.facebook.com/share/1CMcRc3viR/"><i class="fa-brands fa-facebook"></i></a>
+      <a href="https://wa.me/201019639296"><i class="fa-brands fa-whatsapp"></i></a>
+      <a href="https://www.instagram.com/ma7_moud__emam?igsh=MWhqaW9xMXo5ejNmNA=="><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </footer>
+  <script>
+  document.querySelectorAll('.products .product').forEach((el, idx) => {
+    const btn = el.querySelector('.buy-btn');
+    const id = idx + 1; // ترتيب المنتج => id
+    if(btn){
+      btn.addEventListener('click', () => {
+        window.location.href = `product.html?id=${id}`;
+      });
+    }
+  });
+</script>
+
+
+</body>
+</html>
